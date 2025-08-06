@@ -160,7 +160,6 @@
     )
   )
 )
-
 ;; Request payment from another user
 (define-public (request-payment (payer principal) (amount uint) (description (string-ascii 100)) (expires-in-blocks uint))
   (begin
