@@ -262,7 +262,6 @@
     (ok new-fee)
   )
 )
-
 ;; Pause/unpause contract (owner only)
 (define-public (toggle-contract-pause)
   (begin
