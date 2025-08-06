@@ -306,7 +306,6 @@
     payment-fee: (var-get payment-fee)
   }
 )
-
 ;; Check if user is verified
 (define-read-only (is-user-verified (user principal))
   (match (map-get? user-profiles user)
