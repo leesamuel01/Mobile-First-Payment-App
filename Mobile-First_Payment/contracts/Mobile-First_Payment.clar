@@ -186,7 +186,6 @@
     )
   )
 )
-
 ;; Pay a payment request
 (define-public (pay-request (request-id uint))
   (begin
