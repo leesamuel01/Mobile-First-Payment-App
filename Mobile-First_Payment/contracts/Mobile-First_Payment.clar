@@ -118,7 +118,6 @@
 )
 
 ;; Payment Functions
-
 ;; Send payment to another user
 (define-public (send-payment (recipient principal) (amount uint) (description (string-ascii 100)))
   (begin
